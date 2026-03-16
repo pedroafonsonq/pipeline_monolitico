@@ -1,0 +1,7 @@
+credenciais_bq.json
+venv/
+__pycache__/
+.pytest_cache/
+.idea/
+meu_dbt/target/
+*.json
